@@ -1,0 +1,7 @@
+numpy>=1.26
+pandas>=2.1
+pyarrow>=15
+dask[distributed,dataframe]>=2024.1
+matplotlib>=3.8
+pytest>=8.0
+mypy>=1.8

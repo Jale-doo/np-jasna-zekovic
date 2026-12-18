@@ -1,0 +1,17 @@
+cProfile za statistika_spora, 200,000 očitavanja
+         1604578 function calls (1604478 primitive calls) in 0.590 seconds
+
+   Ordered by: internal time
+   List reduced from 525 to 8 due to restriction <8>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.329    0.329    0.590    0.590 /home/claude/mp4/mini_projekat_4/ocitavanja/obrada.py:33(statistika_spora)
+   200000    0.072    0.000    0.126    0.000 /usr/local/lib/python3.13/collections/__init__.py:450(_make)
+   400000    0.046    0.000    0.046    0.000 {built-in method builtins.min}
+   400006    0.045    0.000    0.045    0.000 {built-in method builtins.max}
+   200033    0.034    0.000    0.034    0.000 {built-in method __new__ of type object at 0x1320620}
+   200011    0.032    0.000    0.032    0.000 {method 'get' of 'dict' objects}
+200259/200173    0.020    0.000    0.020    0.000 {built-in method builtins.len}
+        1    0.001    0.001    0.002    0.002 /usr/local/lib/python3.13/site-packages/pandas/core/indexes/base.py:2373(is_monotonic_increasing)
+
+

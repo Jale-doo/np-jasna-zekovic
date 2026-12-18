@@ -38,3 +38,9 @@ jobs:
           mypy .
           bandit -r app
           pip-audit -r requirements.txt
+      - name: Mini projekat 4
+        working-directory: mini_projekat_4
+        run: |
+          pip install -r requirements.txt
+          pytest -v
+          mypy .

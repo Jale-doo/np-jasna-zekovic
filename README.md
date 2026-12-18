@@ -27,3 +27,7 @@ U folderu mini_projekat_2, opis i dijagram klasa su u njegovom README-u.
 ## Mini projekat 3
 
 U folderu mini_projekat_3 (Vozni park API, prvi dio završnog projekta).
+
+## Mini projekat 4
+
+U folderu mini_projekat_4 (optimizacija i skaliranje obrade očitavanja za FleetGuard).
