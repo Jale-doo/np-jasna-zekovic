@@ -30,3 +30,11 @@ jobs:
           pip install -r requirements.txt
           pytest -v
           mypy .
+      - name: Mini projekat 3
+        working-directory: mini_projekat_3
+        run: |
+          pip install -r requirements.txt
+          pytest -v
+          mypy .
+          bandit -r app
+          pip-audit -r requirements.txt
